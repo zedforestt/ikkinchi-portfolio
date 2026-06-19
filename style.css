@@ -1,0 +1,708 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    width: 100%;
+}
+
+.yuqori-qizil-hudud {
+    display: block;
+    width: 100%;
+    background: linear-gradient(135deg, #f0766a, #e55345);
+    padding: 30px 0 60px 0;
+    position: relative;
+    clear: both;
+}
+
+.markaziy-chegara-qutisi {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.tepa-menyu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    width: 100%;
+}
+
+.logo-rasmi {
+    width: 35px;
+    height: auto;
+}
+
+.belgilar-ruyxati {
+    display: flex;
+    list-style: none;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 8px 25px;
+    border-radius: 30px;
+    gap: 20px;
+    align-items: center;
+}
+
+.ichki-ikonka {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.yon-menyu-tugma {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.gamburger-chiziq {
+    width: 28px;
+    height: 3px;
+    background-color: white;
+    border-radius: 2px;
+}
+
+.orta-baxsh {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.chap-rasm-qismi {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.naushnik-rasmi {
+    max-width: 360px;
+    width: 100%;
+    filter: drop-shadow(0px 20px 30px rgba(0, 0, 0, 0.3));
+}
+
+.ong-matn-qismi {
+    flex: 1;
+    padding-left: 60px;
+    color: white;
+}
+
+.tepa-yozuv {
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.katta-nom {
+    font-size: 64px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.qiymat-ruyxati {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.puldor-yangi {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.puldor-eski {
+    font-size: 20px;
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.puldor-yangi::after {
+    content: "";
+    margin-left: 25px;
+    border-right: 2px solid rgba(255, 255, 255, 0.4);
+    height: 25px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.bosiladigan-tugma {
+    background-color: white;
+    color: #e55345;
+    border: none;
+    padding: 14px 45px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+
+.pastki-oq-hudud {
+    display: block;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 80px 0;
+    color: #000000;
+    clear: both; 
+}
+
+.ranglar-bolimi {
+    text-align: center;
+    margin-bottom: 80px;
+    width: 100%;
+}
+
+.kichik-sarlavha-past {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 40px;
+}
+
+.slayder-konteyner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.chap-yonalish, .ong-yonalish {
+    background: none;
+    border: none;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #333333;
+}
+
+.rasmlar-ruyxati-karusel {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 20px;
+}
+
+.yon-naushnik {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 15px;
+    opacity: 0.6;
+}
+
+.yon-naushnik .karusel-element-rasm {
+    width: 100px;
+    height: auto;
+}
+
+.markaziy-naushnik {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+    transform: scale(1.15);
+}
+
+.markaziy-naushnik .karusel-element-rasm {
+    width: 150px;
+    height: auto;
+}
+
+.xususiyatlar-bolimi {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+}
+
+.chap-tomon-matnlari {
+    flex: 1;
+}
+
+.tarif-sarlavha {
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 40px;
+}
+
+.xususiyatlar-ruyxati {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.xususiyat-bandi {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.ikonka-aylana {
+    width: 50px;
+    height: 50px;
+    border: 2px solid #ff7675;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.kichik-logo-rasm {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.matn-qator h3 {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.matn-qator p {
+    font-size: 12px;
+    color: #777777;
+}
+
+.batafsil-havola {
+    font-size: 12px;
+    color: #ff7675;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.ong-tomon-katta-rasm {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.katta-sariq-naushnik {
+    max-width: 350px;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    .orta-baxsh, .xususiyatlar-bolimi {
+        flex-direction: column;
+        text-align: center;
+    }
+    .ong-matn-qismi, .chap-tomon-matnlari {
+        padding-left: 0;
+        margin-top: 40px;
+    }
+    .katta-nom {
+        font-size: 40px;
+    }
+    .qiymat-ruyxati {
+        justify-content: center;
+    }
+    .yon-naushnik {
+        display: none;
+    }
+}
+
+
+
+
+
+.eng-songgi-mahsulotlar-hududi {
+    display: block;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 60px 0 100px 0;
+    clear: both; 
+}
+
+.bolim-yozuvlari {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.katta-sarlavha-ortacha {
+    font-size: 32px;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 15px;
+}
+
+.namuna-matni {
+    font-size: 14px;
+    color: #777777;
+    line-height: 1.6;
+}
+
+.mahsulot-kartalari-ruyxati {
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+}
+
+.mahsulot-kartasi {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.rasm-orqa-foni {
+    width: 100%;
+    height: 320px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.pushti-fon { background-color: #ffeef0; }
+.yashil-fon { background-color: #eefbfa; }
+
+.karta-ichki-rasmi {
+    max-width: 220px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0px 10px 15px rgba(0, 0, 0, 0.05));
+    transition: transform 0.3s;
+}
+
+.mahsulot-kartasi:hover .karta-ichki-rasmi {
+    transform: scale(1.05); /* Sichqoncha borganda rasm sal kattalashadi */
+}
+
+.savatcha-aylanasi {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+.pushti-savat { color: #ff7675; }
+.yashil-savat { color: #2ecc71; }
+
+.baho-qatori {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.yulduzcha-belgisi {
+    color: #ffa801; 
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+.baho-raqami {
+    font-size: 14px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.nom-va-narx-qatori {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.mahsulot-nomlanishi {
+    font-size: 16px;
+    font-weight: 700;
+    color: #333333;
+}
+
+.mahsulot-qiymati {
+    font-size: 16px;
+    font-weight: 700;
+    color: #000000;
+}
+
+@media (max-width: 768px) {
+    .mahsulot-kartalari-ruyxati {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .rasm-orqa-foni {
+        height: 280px;
+    }
+}
+
+
+
+
+
+
+
+
+.quti-ichidagilar-hududi {
+    display: block;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 60px 0 100px 0;
+    clear: both; 
+}
+
+.quti-kontent-bloki {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    width: 100%;
+}
+
+.quti-chap-rasm {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quti-asosiy-rasmi {
+    max-width: 450px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0px 15px 30px rgba(0, 0, 0, 0.08));
+}
+
+.quti-ong-matn {
+    flex: 1;
+    padding-left: 20px;
+}
+
+.quti-sarlavhasi {
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #000000;
+    margin-bottom: 35px;
+}
+
+.quti-ruyxat-elementlari {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.quti-ruyxat-elementlari li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #f0f0f0;
+    width: 80%;
+}
+
+.uq-belgisi {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25px;
+    height: 25px;
+    border: 1px solid #cccccc;
+    border-radius: 50%;
+    font-size: 11px;
+    color: #555555;
+}
+
+.ruyxat-matni {
+    font-size: 15px;
+    color: #444444;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .quti-kontent-bloki {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+    .quti-ong-matn {
+        padding-left: 0;
+        width: 100%;
+    }
+    .quti-ruyxat-elementlari li {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+
+
+
+
+
+
+.obuna-va-pastki-hudud {
+    display: block;
+    width: 100%;
+    background-color: #ffffff;
+    padding-top: 60px;
+    clear: both; 
+}
+
+.obuna-paneli {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto 80px auto;
+    background-color: #fff8f8;
+    border-radius: 25px;
+    padding: 40px;
+    text-align: center;
+}
+
+.obuna-sarlavhasi {
+    font-size: 32px;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.obuna-tarifi {
+    font-size: 14px;
+    color: #666666;
+    margin-bottom: 25px;
+}
+
+.kiritish-formasi {
+    display: flex;
+    background-color: #ffffff;
+    border-radius: 30px;
+    padding: 6px 10px;
+    max-width: 500px;
+    margin: 0 auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.02);
+    align-items: center;
+    justify-content: space-between;
+}
+
+.elektron-pochta-maydoni {
+    border: none;
+    outline: none;
+    padding-left: 20px;
+    font-size: 14px;
+    color: #444444;
+    flex: 1;
+}
+
+.obuna-tugmasi {
+    background-color: #f0766a;
+    color: #ffffff;
+    border: none;
+    padding: 12px 35px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.obuna-tugmasi:hover {
+    background-color: #e55345;
+}
+
+.eng-pastki-qizil-blok {
+    width: 100%;
+    background-color: #e86356;
+    padding: 40px 0;
+}
+
+.ichki-futer-joylashuvi {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.futer-asosiy-logo {
+    width: 40px;
+    height: auto;
+    display: block;
+}
+
+.futer-orta-menyu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.futer-orta-menyu li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+.futer-orta-menyu li a:hover {
+    opacity: 0.8;
+}
+
+.futer-ong-tarmoqlar {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+.tarmoq-ikonkasi {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .obuna-paneli {
+        padding: 30px 20px;
+    }
+    .kiritish-formasi {
+        flex-direction: column;
+        gap: 15px;
+        background: none;
+        box-shadow: none;
+    }
+    .elektron-pochta-maydoni {
+        background-color: #ffffff;
+        padding: 14px 20px;
+        border-radius: 25px;
+        width: 100%;
+    }
+    .obuna-tugmasi {
+        width: 100%;
+        padding: 14px;
+    }
+    .ichki-futer-joylashuvi {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+}
+
